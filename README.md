@@ -6,8 +6,8 @@ VGA mode 13h, no libraries, no C, our own keyboard and timer interrupt handlers,
 ## Team (Group 10)
 | Member | Roll no. | Modules built |
 |---|---|---|
-| Muhammad Usman | 24P-0665 | *(fill in)* |
-| Abdul Muqeet | 24P-0716 | *(fill in)* |
+| Muhammad Usman | 24P-0665 | 8-15 |
+| Abdul Muqeet | 24P-0716 | 1-7 |
 
 ## Build and run
 - Linux: `./build.sh`  (runs `nasm -f bin -I src/ src/mario.asm -o MARIO.COM -l mario.lst`)
