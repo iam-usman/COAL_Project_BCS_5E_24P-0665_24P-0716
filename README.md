@@ -68,8 +68,7 @@ Menus and the P / Enter / Esc keys use **edge detection** (a key counts only in 
 - Flag points are added when the pole is touched (Module 12), the time bonus when LEVEL COMPLETE is entered; both go through `AddScore` (clamp 999,999).
 - `HitBlock` runs inside Mario's movement step (earlier than manual step 5).
 
-## Bonus features
-None.
+
 
 ## Known limitations
 - Frame timers count frames, so on a very slow computer the screens last longer than real time.
