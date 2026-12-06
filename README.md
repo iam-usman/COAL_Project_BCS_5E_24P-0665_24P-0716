@@ -74,4 +74,3 @@ Menus and the P / Enter / Esc keys use **edge detection** (a key counts only in 
 - Frame timers count frames, so on a very slow computer the screens last longer than real time.
 - Super Mario has only the standing picture (also used while sliding/walking in the win sequence).
 - The Koopa art direction is a constant (`KOOPA_ART_LEFT`); change it if it looks wrong.
-- Pause/Break key and Shift pressed before the program starts are not handled.
